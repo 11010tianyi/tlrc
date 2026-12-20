@@ -94,7 +94,7 @@ Standard options:
 
 AI options:
   -e, --explain                   Explain command with AI (cached)
-  -r, --refresh                   Delete AI + explanation cache, regenerate
+      --refresh                   Delete AI + explanation cache, regenerate
   -m, --model <MODEL>             Override provider (deepseek, openai, ollama)
       --init                      Initialize ~/.aitldr/config.toml
       --ai-status                 Show AI configuration

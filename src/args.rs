@@ -145,7 +145,7 @@ pub struct Cli {
     pub explain: bool,
 
     /// Refresh AI-generated page (delete AI cache and explanation cache, then regenerate).
-    #[arg(short, long)]
+    #[arg(long)]
     pub refresh: bool,
 
     /// Override AI model provider for this invocation (deepseek, openai, ollama).

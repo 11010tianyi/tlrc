@@ -94,7 +94,7 @@ tldr [OPTIONS] [PAGE]...
 
 AI 选项：
   -e, --explain                   用 AI 解释命令（自动缓存）
-  -r, --refresh                   删除 AI 页面和解释缓存，重新生成
+      --refresh                   删除 AI 页面和解释缓存，重新生成
   -m, --model <MODEL>             覆盖 AI 提供者（deepseek、openai、ollama）
       --init                      初始化 ~/.aitldr/config.toml
       --ai-status                 显示 AI 配置状态
